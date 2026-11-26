@@ -97,8 +97,34 @@ For this lab, select Autonomous.
 3.  Open the knowledge base and choose Files / Add source. Upload NovaTech_Knowledge_Base.txt.
 4.  Select Process Files. Verify that processing completes and the file is listed as processed. If delayed, use the instructor’s backup knowledge base.
 
-### 4.3  Associate knowledge
+### 4.3: Associate knowledge
 
 1.  Open your NovaTech agent > Configuration > Knowledge.
 2.  Choose NovaTech-Knowledge-PODXX from the selector.
 3.  Save changes.
+
+
+## **Exercise 5: Voice and human handover**
+
+### 5.1: Configure conversational settings
+
+1.  Open Configuration > Conversation (called Language in some releases).
+2.  Select English and a suitable available voice; choose British English if supported.
+3.  Use a natural speaking rate and concise responses. Where supported, enable interruption handling and conversational acknowledgements.
+4.  Save changes.
+
+| **Setting** | **Recommended** |
+| --- | --- |
+| Language | English |
+| Voice | Available British English voice |
+| Speaking rate | Normal / 1.0 if offered |
+| Response length | Short if available |
+| Barge-in | Enabled if configurable |
+
+### 5.2: Enable Agent handover
+
+1.  Open Configuration > Actions.
+2.  Locate the system-provided Agent handover action.
+3.  Verify it is enabled. Save any changes.
+
+![alt text](assets/image-2.png)
