@@ -1,17 +1,12 @@
 # Overview
 
+## Course Description
+
+Join us for an interactive lab session where you'll learn how to set up Webex AI Agent from scratch. This hands-on walkthrough will guide you through configuring AI-powered virtual agents to streamline customer interactions and enhance support experiences. We'll cover everything from initial setup and integration with Webex Contact Center to designing intelligent conversation flows. By the end of the session, you'll have a functional Webex AI Agent and a clear understanding of how to optimise its capabilities for your business needs.
+
 ## Learning Objectives
-In this interactive lab, you will learn how to build and deploy a fully functional Webex AI Agent.
-By the end of this session, you will:
 
-* Set up a Webex AI Agent from scratch.
-* Integrate the agent with Webex Contact Center.
-* Design simple yet effective conversation flows.
-* Test and optimize your AI Agent for immediate use.
-
-## Disclaimer
-
-Although the lab design and configuration examples could be used as a reference, for design related questions please contact your representative at Cisco, or a Cisco partner.
+Create an autonomous agent; configure goals, instructions, knowledge and conversational settings; validate chat and voice; publish and route a contact centre call; review sessions and identify improvements.
 
 <!-- ## Lab Access -->
 ## **Lab Prerequisites**
@@ -26,9 +21,13 @@ Although the lab design and configuration examples could be used as a reference,
 
 | **Time** | **Activity** |
 | --- | --- |
-| 0-5 min | Welcome and Session Overview |
-| 5-10 min | Introduction to Webex AI Agent and Architecture |
-| 10-25 min | Initial Setup: Configure Webex AI Agent |
-| 25-40 min | Designing Basic Conversation Flows |
-| 40-50 min | Testing and Deploying the AI Agent |
-| 50-60 min | Optimization Tips, Key Takeaways, and Q&A |
+| 0-5 min | Introduction, scenario and prerequisites |
+| 5-10 min | Access Studio |
+| 10-15 min | Create the AI Agent |
+| 15-25 min | Configure profile and guardrails |
+| 25-35 min | Build and associate knowledge |
+| 35-40 min | Voice and handover |
+| 40-47 min | Test and optimise |
+| 47-50 min | Publish |
+| 50–58 min | Contact Center integration |
+| 58–60 min | Review and complete
