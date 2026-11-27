@@ -9,7 +9,7 @@ Join us for an interactive lab session where you'll learn how to set up Webex AI
 Create an autonomous agent; configure goals, instructions, knowledge and conversational settings; validate chat and voice; publish and route a contact centre call; review sessions and identify improvements.
 
 <!-- ## Lab Access -->
-## **Lab Prerequisites**
+## Lab Prerequisites
 
 * **Webex Contact Center tenant access** (Provided for you).
 * Basic familiarity with Webex Contact Center components.
@@ -17,7 +17,7 @@ Create an autonomous agent; configure goals, instructions, knowledge and convers
 
 <!-- ## Getting Started -->
 
-## **Lab Agenda (60 Minutes)**
+## Lab Agenda (60 Minutes)
 
 | **Time** | **Activity** |
 | --- | --- |
