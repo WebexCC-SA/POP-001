@@ -15,7 +15,7 @@ The AI Agent uses an assigned knowledge base for policy questions. A handover ac
 2.  Confirm that the organisation name matches your assigned lab tenant.
 3.  Navigate to **Services** > **Contact Center** > **Customer Experience** > **AI Agent**. Click the **Build Your AI Agent** button
 
-![alt text](assets/image-1.png)
+![alt text](<assets/Nov-26-2026 14-24-25.gif>)
 
 ### 1.2: Explore the interface
 
