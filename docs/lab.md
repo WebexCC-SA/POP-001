@@ -11,7 +11,7 @@ The AI Agent uses an assigned knowledge base for policy questions. A handover ac
 
 ### 1.1: Launch Studio
 
-1.  Open https://admin.webex.com and sign in with your lab credentials.
+1.  Open <a href="https://admin.webex.com" target="_blank">Webex Control Hub</a> and sign in with your lab credentials.
 2.  Confirm that the organisation name matches your assigned lab tenant.
 3.  Navigate to **Services** > **Contact Center** > **Customer Experience** > **AI Agent**. Click the **Build Your AI Agent** button
 
