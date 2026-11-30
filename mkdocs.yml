@@ -90,6 +90,7 @@ nav:
   - Lab:
       - Overview: overview.md
       - Lab Exercise: lab.md
+      - Bonus Exercise: Bonus_Lab.md
       # - Conclusion: conclusion.md
   # - Topologies: topologies.md
   - How to use this guide:
