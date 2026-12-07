@@ -177,9 +177,10 @@ For incorrect facts, check the knowledge association and file. For verbose or re
 
 ### 7.2: Configure the voice flow
 
-1.  Return to Control Hub > Services > Contact Center > Customer Experience > Flows. Open your assigned starter flow.
-2.  Drag Virtual Agent V2 onto the canvas and connect NewPhoneContact to it.
-3.  Select the activity and configure the following values.
+1.  Return to Control Hub > Services > Contact Center > Customer Experience > Flows > Manage Flows > Create Flow.
+2.  Give it the name of your lab NovaTech-Support-PODXX
+3.  Drag Virtual Agent V2 onto the canvas and connect NewPhoneContact to it.
+4.  Select the activity and configure the following values.
 
 | **Field** | **Value** |
 | --- | --- |
@@ -188,13 +189,49 @@ For incorrect facts, check the knowledge association and file. For verbose or re
 | Contact Center AI Config | Webex AI Agent Autonomous |
 | Virtual agent | NovaTech-Support-PODXX (published) |
 
+![alt text](<assets/Create Flow.gif>)
+
 ## **Exercise 8: Wire the outcome paths**
 
 | **Outcome** | **Destination** |
 | --- | --- |
 | Handled | Disconnect Contact |
-| Escalated | Queue Contact → assigned support queue and queue treatment |
-| Errored | Fallback announcement → support queue; preserve error handling |
+| Escalated | Queue Contact → Channel Type **Voice** → Queue **Queue-1** |
+
+Connect QueueContact activity to DisconnectContact
+
+![alt text](assets/EscalateHandle.gif)
+
+Save, validate and publish the flow
+
+![alt text](assets/ValidatePublish.gif)
+
+## **Exercise 9: Create Entry Point and assign number**
+
+1.  Return to Control Hub > Services > Contact Center > Customer Experience > Entry points
+2.  Create an entry point
+3.  Give it the name of your lab NovaTech-Support-PODXX
+4.  Set Channel-Type to Inbound Telephony
+5.  Set Service level threshold to 45
+6.  Set Routing flow to the flow created in 7.2
+7.  Set Music on hold to defaultmusic_on_hold.wav
+8.  Set Version Label to Latest
+9.  Under Phone numbers click Add
+10. Set Webex Calling location to Site1
+11. Set Extension to unique 4 digits
+12. Click the tick next to Actions
+13. Click Create
+
+![alt text](assets/CreateEntryPoint.gif)
+
+![alt text](assets/AssignNumber.gif)
+
+## **Exercise 10: Test Inbound Call**
+
+1. To test call +13502095585
+2. When prompted enter the 4 digit number you assigned to your entry point
+3. You will be greeted by your AI Agent
+
 
 **Congratulations this completes the main lab**
 
