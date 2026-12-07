@@ -40,28 +40,28 @@ In this lab you will create an AI Agent for your favourite sports team
         HANDOVER: If a customer asks for a human, invoke Agent handover promptly. Escalate complaints, complex requests, missing knowledge and requests needing customer records. Acknowledge frustration and explain the next step.
         CLOSE: Check whether the issue is resolved and thank the customer.
     ```
-1. Click Save Changes
-2. Click on Knowledge tab
-3. Under Knowledge Base click Create Knowledge Base
-4. Set the Knowledge base name to
+5. Click Save Changes
+6. Click on Knowledge tab
+7. Under Knowledge Base click Create Knowledge Base
+8. Set the Knowledge base name to
 !!! Knowledge_Base_Name
 
     ```javascript
             
     YourFirstName-[teamname]
     ```
-1.  Set the description to describe that this is the knowledge base for your sports team for example "knowledge base for Arsenal"
+9.  Set the description to describe that this is the knowledge base for your sports team for example "knowledge base for Arsenal"
 !!! Description
 
     ```javascript
     
     This is the knowledge base for [SportsTeamName]
     ```
-1.   Under Sources select Extract Websites and agree to the warning
-2.   Set the source name to "Website"
-3.   Description to "Website for sports tean"
-4.   Set the starting url to the main page
-5.  Set depth limit to 2
-6.  Set the page limit to 1 to save time
-7.  Add another website source to the sports teams fixtures
-8.  When syncing is completed test your AI Agent
+10.   Under Sources select Extract Websites and agree to the warning
+11.   Set the source name to "Website"
+12.   Description to "Website for sports tean"
+13.   Set the starting url to the main page
+14.  Set depth limit to 2
+15.  Set the page limit to 1 to save time
+16.  Add another website source to the sports teams fixtures
+17.  When syncing is completed test your AI Agent
