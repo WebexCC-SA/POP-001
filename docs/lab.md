@@ -37,16 +37,16 @@ The AI Agent uses an assigned knowledge base for policy questions. A handover ac
 | Predefined conversational logic and structured tasks | Natural language instructions, knowledge and actions |
 | Predictable process with designed paths | Flexible conversations within configured boundaries |
 
-For this lab, select Autonomous.
+For this lab, select **Autonomous**.
 
-1.  On the Dashboard, select + Create agent.
-2.  Choose Start from scratch, then Next.
-3.  Select Autonomous. If a primary function is requested, choose Answer questions.
+1.  On the Dashboard, select + **Create agent**.
+2.  Choose **Start from scratch**, then **Next**.
+3.  Select **Autonomous**. If a primary function is requested, choose Answer questions.
 4.  Enter the profile values below and select Create.
 
 | **Field** | **Lab value** |
 | --- | --- |
-| Agent name | NovaTech-Support-PODXX |
+| Agent name | PODXX-NovaTech-Support |
 | System ID | Retain generated identifier |
 | Agent type | Autonomous |
 | AI engine | Webex AI Pro 2.0 if available; otherwise approved engine |
@@ -60,7 +60,7 @@ For this lab, select Autonomous.
 
 1.  Open your agent and select **Configuration** > **Profile**.
 2.  Paste the goal and welcome message below into their respective fields.
-3.  Paste the instruction block into Instructions. Save changes. Do not publish yet.
+3.  Paste the instruction block into **Instructions**. Save changes. Do not publish yet.
 
 !!! Transparency_message
 
@@ -91,22 +91,22 @@ For this lab, select Autonomous.
 
 ### 4.1: Prepare the knowledge file
 
-1. Download the file NovaTech_Knowledge_Base.txt that your instructor sent
+1. Download the file **NovaTech_Knowledge_Base.txt** available on Webex Academy course page
 
 ### 4.2: Create and process a knowledge base
 
-1.  From Studio, open Knowledge and choose the option to create a knowledge base. Alternatively use + Add New from the agent knowledge selector.
-2.  Name it NovaTechKnowledgePODXX.
-3.  Add the Description Knowledge base for NovaTech
-4.  Open the knowledge base and choose Files / Add source. Upload NovaTech_Knowledge_Base.txt.
-5.  Select Process Files. Verify that processing completes and the file is listed as processed
+1.  From Studio, open **Knowledge** and choose the option to **create a knowledge base**. Alternatively use + Add New from the agent knowledge selector.
+2.  Name it PODXXNovaTechKnowledge.
+3.  Add the **Description** Knowledge base for NovaTech
+4.  Open the knowledge base and choose **Files** / **Add source**. Upload NovaTech_Knowledge_Base.txt
+5.  Select **Process Files**. Verify that processing completes and the file is listed as processed
 
 ![alt text](<assets/Create Knowledge Base.gif>)
 
 ### 4.3: Associate knowledge
 
-1.  Open your NovaTech agent > Configuration > Knowledge.
-2.  Choose NovaTech-Knowledge-PODXX from the selector.
+1.  Open your **NovaTech agent** > **Configuration** > **Knowledge**.
+2.  Choose PODXX-NovaTech-Knowledge from the selector.
 3.  Save changes.
 
 ![alt text](assets/AssociateKnowledgeBase.gif)
@@ -115,9 +115,9 @@ For this lab, select Autonomous.
 
 ### 5.1: Configure conversational settings
 
-1.  Open Configuration > Conversation.
-2.  Select English and a suitable available voice; choose British English if supported.
-3.  Use a natural speaking rate and concise responses. Where supported, enable interruption handling and conversational acknowledgements.
+1.  Open **Configuration** > **Conversation**.
+2.  Select **English** and a suitable available voice; choose **British English** if supported.
+3.  Use a **natural speaking** rate and **concise responses**. Where supported, enable interruption handling and conversational acknowledgements.
 4.  Save changes.
 
 | **Setting** | **Recommended** |
@@ -132,8 +132,8 @@ For this lab, select Autonomous.
 
 ### 5.2: Enable Agent handover
 
-1.  Open Configuration > Actions.
-2.  Locate the system-provided Agent handover action.
+1.  Open **Configuration** > **Actions**.
+2.  Locate the system-provided **Agent handover** action.
 3.  Verify it is enabled. Save any changes.
 
 ![alt text](assets/image-2.png)
@@ -142,7 +142,7 @@ For this lab, select Autonomous.
 
 ### 6.1: Chat and voice preview
 
-1.  Select Preview in the agent header. Start a chat. Verify the welcome message.
+1.  Select **Preview** in the agent header. **Start a chat**. Verify the welcome message.
 2.  Ask about express delivery, then ask “What about standard delivery?” in the same session.
 3.  Start a fresh voice preview if supported. Grant microphone permission, speak a question, review the transcript and end the call.
 4.  Use the following test matrix; prioritise the first four and escalation during the live lab.
@@ -169,7 +169,7 @@ For incorrect facts, check the knowledge association and file. For verbose or re
 
 ### 7.1: Publish the agent 
 
-1.  Select Publish in the agent header.
+1.  Select **Publish** in the agent header.
 2.  Enter a version name, e.g. v1.0 - NovaTech Customer Support, if prompted. Confirm publishing.
 3.  Open History and verify that the published version exists.
 
@@ -177,28 +177,33 @@ For incorrect facts, check the knowledge association and file. For verbose or re
 
 ### 7.2: Configure the voice flow
 
-1.  Return to Control Hub > Services > Contact Center > Customer Experience > Flows > Manage Flows > Create Flow.
-2.  Give it the name of your lab NovaTech-Support-PODXX
-3.  Drag Virtual Agent V2 onto the canvas and connect NewPhoneContact to it.
-4.  Select the activity and configure the following values.
+1.  Return to **Control Hub** > **Services** > **Contact Center** > **Customer Experience** > **Flows** > **Manage Flows** > **Create Flow**.
+2.  Select to **Start From Scratch**
+3.  Give it the name of your lab PODXX-NovaTech-Support
+4.  From the menu on the left drag **Virtual Agent V2** onto the canvas and connect **NewPhoneContact** to it.
+5.  Select the **Virtual Agent V2** activity and configure the following values.
 
 | **Field** | **Value** |
 | --- | --- |
 | Activity label | NovaTech_AI_Agent |
 | Configuration type | Static Contact Center AI Config, where shown |
 | Contact Center AI Config | Webex AI Agent Autonomous |
-| Virtual agent | NovaTech-Support-PODXX (published) |
+| Virtual agent | PODXX-NovaTech-Support (published) |
 
 ![alt text](<assets/Create Flow.gif>)
 
 ## **Exercise 8: Wire the outcome paths**
+
+1. From the left menu drag and drop **DisconnectContact**
+2. From the left menu drag and drop **Queue Contact**
+3. Connect QueueContact activity to DisconnectContact
+4. From **Virtual Agent V2** connect as below
 
 | **Outcome** | **Destination** |
 | --- | --- |
 | Handled | Disconnect Contact |
 | Escalated | Queue Contact → Channel Type **Voice** → Queue **Queue-1** |
 
-Connect QueueContact activity to DisconnectContact
 
 ![alt text](assets/EscalateHandle.gif)
 
@@ -208,19 +213,19 @@ Save, validate and publish the flow
 
 ## **Exercise 9: Create Entry Point and assign number**
 
-1.  Return to Control Hub > Services > Contact Center > Customer Experience > Entry points
-2.  Create an entry point
-3.  Give it the name of your lab NovaTech-Support-PODXX
-4.  Set Channel-Type to Inbound Telephony
-5.  Set Service level threshold to 45
-6.  Set Routing flow to the flow created in 7.2
-7.  Set Music on hold to defaultmusic_on_hold.wav
-8.  Set Version Label to Latest
-9.  Under Phone numbers click Add
-10. Set Webex Calling location to Site1
-11. Set Extension to unique 4 digits
-12. Click the tick next to Actions
-13. Click Create
+1.  Return to **Control Hub** > **Services** > **Contact Center** > **Customer Experience** > **Entry points**
+2.  **Create** an entry point
+3.  Give it the name of your lab **PODXX-NovaTech-Support**
+4.  Set **Channel-Type** to **Inbound Telephony**
+5.  Set **Service level threshold** to 45
+6.  Set **Routing flow** to the flow created in 7.2
+7.  Set **Music on hold** to defaultmusic_on_hold.wav
+8.  Set **Version Label** to **Latest**
+9.  Under **Phone numbers** click **Add**
+10. Set **Webex Calling location**to **Site1**
+11. Set **Extension** to unique 4 digits
+12. Click the tick next to **Actions**
+13. Click **Create**
 
 ![alt text](assets/CreateEntryPoint.gif)
 
